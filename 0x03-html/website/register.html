@@ -33,6 +33,7 @@
     <section>
     <h2>Registration Information</h2>
 
+
     <p>
         To become a member of Future Coders Network,
         interested learners should provide their basic
@@ -45,6 +46,183 @@
         <li>Programming experience</li>
         <li>Learning interests</li>
     </ul>
+    <form action="/submit" method="post">
+
+    <fieldset>
+    <legend>Personal Information</legend>
+
+    <p>
+        <label for="full-name">Full Name:</label>
+        <input
+            type="text"
+            id="full-name"
+            name="full-name"
+            minlength="3"
+            maxlength="50"
+            required>
+    </p>
+
+    <p>
+        <label for="email">Email Address:</label>
+        <input
+            type="email"
+            id="email"
+            name="email"
+            required>
+    </p>
+
+    <p>
+        <label for="phone">Phone Number:</label>
+        <input
+            type="tel"
+            id="phone"
+            name="phone">
+    </p>
+
+    <p>
+        <label for="birth-date">Date of Birth:</label>
+        <input
+            type="date"
+            id="birth-date"
+            name="birth-date"
+            min="1950-01-01"
+            max="2010-12-31">
+    </p>
+
+    <p>
+        <label for="age">Age:</label>
+        <input
+            type="number"
+            id="age"
+            name="age"
+            min="16"
+            max="100">
+    </p>
+
+    <p>
+        <label for="username">Username:</label>
+        <input
+            type="text"
+            id="username"
+            name="username"
+            pattern="[A-Za-z0-9]{4,16}"
+            title="Enter 4 to 16 letters or numbers."
+            required>
+    </p>
+
+    <p>
+        <label for="password">Password:</label>
+        <input
+            type="password"
+            id="password"
+            name="password"
+            minlength="8"
+            required>
+    </p>
+
+</fieldset>
+
+   <fieldset>
+    <legend>Learning Information</legend>
+
+    <fieldset>
+        <legend>Programming Experience</legend>
+
+        <p>
+            <input
+                type="radio"
+                id="beginner"
+                name="experience"
+                value="beginner"
+                required>
+            <label for="beginner">Beginner</label>
+        </p>
+
+        <p>
+            <input
+                type="radio"
+                id="intermediate"
+                name="experience"
+                value="intermediate">
+            <label for="intermediate">Intermediate</label>
+        </p>
+
+        <p>
+            <input
+                type="radio"
+                id="advanced"
+                name="experience"
+                value="advanced">
+            <label for="advanced">Advanced</label>
+        </p>
+    </fieldset>
+
+    <p>Select your learning interests:</p>
+
+    <p>
+        <input type="checkbox" id="web" name="interests" value="web-development">
+        <label for="web">Web Development</label>
+    </p>
+
+    <p>
+        <input type="checkbox" id="python" name="interests" value="python">
+        <label for="python">Python Programming</label>
+    </p>
+
+    <p>
+        <label for="learning-area">Preferred Learning Area:</label>
+        <select id="learning-area" name="learning-area" required>
+            <option value="" selected disabled>Choose a learning area</option>
+            <option value="web">Web Development</option>
+            <option value="python">Python Programming</option>
+            <option value="data-science">Data Science</option>
+            <option value="cybersecurity">Cybersecurity</option>
+        </select>
+    </p>
+
+    <p>
+        <label for="goals">Tell us about your learning goals:</label>
+        <textarea
+            id="goals"
+            name="goals"
+            rows="5"
+            maxlength="500"></textarea>
+    </p>
+
+    <p>
+        <input
+            type="checkbox"
+            id="agreement"
+            name="agreement"
+            value="agreed"
+            required>
+        <label for="agreement">
+            I agree to the membership information and participation guidelines.
+        </label>
+    </p>
+</fieldset>
+
+    <button type="submit">Register</button>
+    <button type="reset">Reset</button>
+
+</form>
+<section>
+    <h2>Search Learning Resources</h2>
+
+    <p>Search for programming topics and learning materials.</p>
+
+    <form method="get">
+        <p>
+            <label for="resource-search">Search topic:</label>
+            <input
+                type="text"
+                id="resource-search"
+                name="q">
+        </p>
+
+        <button type="submit">Search</button>
+    </form>
+</section>
 </section>
 </main>
 <footer>
