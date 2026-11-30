@@ -1,62 +1,73 @@
+
 # Task 3: Tables, Media, and Embedded Content
 
 ## 1. HTML Table
 
 I used an HTML table to display the weekly learning schedule of Future Coders Network.
 
-The table contains three columns: Day, Activity, and Description. It uses the `<caption>` element to describe the table, `<thead>` to group the column headings, and `<tbody>` to group the activity rows.
+The table contains three columns: Day, Activity, and Description. It uses:
 
-I used `scope="col"` for column headings and `scope="row"` for the day headings to help browsers and assistive technologies understand the relationship between the headings and the table data.
+- `caption` to describe the table.
+- `thead` to group the column headings.
+- `tbody` to group the activity rows.
+- `scope="col"` to identify column headings.
+- `scope="row"` to identify row headings.
 
-The table contains five learning activities scheduled throughout the week.
+The table includes five learning activities scheduled throughout the week.
 
 ## 2. Figures and Captions
 
-I used the `<figure>` element to group images with their descriptions.
+I used two HTML `figure` elements to display images related to software development and modern technology.
 
-Each figure contains an `<img>` element with meaningful alternative text (`alt`) and a `<figcaption>` element to provide a visible description of the image.
+Each figure contains:
 
-The first image represents a software development workspace, while the second illustrates artificial intelligence and robotics.
+- An `img` element to display the image.
+- Descriptive `alt` text for accessibility.
+- A `figcaption` element to explain the image.
 
 ## 3. Audio and Video
 
-I used the `<audio>` and `<video>` elements to add multimedia content to the learning schedule page.
+I added audio and video introductions using the HTML `audio` and `video` elements.
 
-Both elements include the `controls` attribute, allowing users to play, pause, and control the media.
+Both media elements include:
 
-I used the `<source>` element with the appropriate MIME types:
-- `audio/mpeg` for the MP3 audio file.
-- `video/mp4` for the MP4 video file.
+- `controls` to allow users to play, pause, and control playback.
+- `source` elements with the correct media file paths and MIME types.
+- Download links as fallback options.
 
-I also included fallback download links inside the media elements so users can download the files if their browsers cannot play them.
-
-The audio and video files are stored in the local `media` folder. Both files are smaller than 5 MB. I did not use autoplay, so users can choose when to play the media.
+The media files are stored in the website's `media` directory.
 
 ## 4. Embedded Content
 
-I used the `<iframe>` element to embed an external YouTube learning video about HTML and CSS.
+I used an `iframe` to embed an external HTML and CSS learning video from YouTube.
 
-I added a descriptive `title` attribute to help people using assistive technologies understand the content of the embedded frame.
+The iframe includes a descriptive `title`, width, height, and `loading="lazy"` attribute.
 
-I also used the `width` and `height` attributes to define the dimensions of the embedded video.
+I also provided a direct YouTube link as an alternative if the embedded video does not work.
 
 ## 5. Blockquote and Code Example
 
-I used the `<blockquote>` element to display a quotation related to web accessibility. The `cite` attribute identifies the source of the quotation.
+I used the `blockquote` element to display a quotation about web accessibility, with a `cite` attribute identifying its source.
 
-I used the `<pre>` and `<code>` elements to display an HTML code example. The `<pre>` element preserves whitespace and formatting, while `<code>` identifies the content as computer code.
+I used the `footer` and `cite` elements to provide the quotation's attribution.
+
+I also used `pre` and `code` elements to display an HTML heading example while preserving its formatting.
 
 ## 6. Media Credits
 
 ### Audio
-- **File:** `network-introduction.mp3`
-- **Title:** Technology Logo
-- **Creator:** 35433346
-- **Source:** [Pixabay – Technology Logo](https://pixabay.com/sound-effects/musical-technology-logo-154000/)
-- **Licence:** [Pixabay Content License](https://pixabay.com/service/license-summary/)
+
+- File: `network-introduction.mp3`
+- Title: Technology Logo
+- Creator: Pixabay contributor ID 35433346
+- Source: [Pixabay](https://pixabay.com/sound-effects/musical-technology-logo-154000/)
+- License: Pixabay Content License.
 
 ### Video
-- **File:** `coding-workshop.mp4`
-- **Title:** Experienced programmer working on a powerful computer
-- **Source:** [Mixkit – Experienced Programmer](https://mixkit.co/free-stock-video/experienced-programmer-working-on-a-powerful-computer-41656/)
-- **Licence:** See the licence displayed on the Mixkit clip page.
+
+- File: `coding-workshop.mp4`
+- Title: Experienced programmer working on a powerful computer.
+- Source: [Mixkit](https://mixkit.co/free-stock-video/experienced-programmer-working-on-a-powerful-computer-41656/)
+- License: See the license displayed on the Mixkit clip page.
+
+
