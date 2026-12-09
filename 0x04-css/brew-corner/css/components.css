@@ -1,0 +1,49 @@
+
+/* Hero */
+.hero {
+    height: 200px;
+    background-color: var(--color-bg);
+    background-image: url("https://images.unsplash.com/photo-1495474472287-4d71bcdd2085");
+    background-size: cover;
+    background-position: center;
+    border-radius: var(--radius-md);
+}
+
+/* Menu cards */
+.card {
+    background-color: var(--color-bg);
+    border: 2px solid var(--color-accent);
+    border-radius: var(--radius-md);
+    box-shadow: 0 4px 8px var(--color-accent);
+    padding: var(--space-md);
+    margin: var(--space-md) 0;
+}
+
+/* Featured card */
+.card--featured {
+    border-color: var(--color-primary);
+}
+
+/* Card title */
+.card__title {
+    color: var(--color-primary);
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+/* Avatar */
+.avatar {
+    width: 80px;
+    height: 80px;
+    background-color: var(--color-accent);
+    border-radius: 50%;
+}
+
+/* Specials */
+.specials {
+    height: 120px;
+    border: 2px solid var(--color-primary);
+    overflow: auto;
+    padding: var(--space-sm);
+    margin-top: var(--space-md);
+}

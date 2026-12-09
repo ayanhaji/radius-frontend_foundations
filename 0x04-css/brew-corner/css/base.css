@@ -1,0 +1,54 @@
+
+* {
+    box-sizing: border-box;
+}
+
+/* Body */
+body {
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    font-weight: 400;
+    line-height: 1.6;
+    letter-spacing: 0.02em;
+    background-color: var(--color-bg);
+    color: var(--color-text);
+    margin: 0;
+    padding: var(--space-md);
+}
+
+/* Header */
+.header {
+    background-color: var(--color-primary);
+    padding: var(--space-sm);
+    margin-bottom: var(--space-md);
+}
+
+/* Navigation */
+.nav__link {
+    display: inline-block;
+    padding: var(--space-sm) var(--space-md);
+    color: var(--color-bg);
+    text-decoration: none;
+    text-transform: uppercase;
+}
+
+/* Main heading */
+.header__title {
+    color: var(--color-primary);
+    font-size: 2rem;
+    font-weight: 700;
+    line-height: 1.2;
+    letter-spacing: 0.03em;
+    text-align: center;
+    margin-bottom: var(--space-md);
+}
+
+/* Paragraph */
+p {
+    color: var(--color-text);
+}
+
+/* Card paragraph */
+.card p {
+    color: var(--color-text);
+}
